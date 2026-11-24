@@ -33,7 +33,7 @@ dist_km = nx.shortest_path_length(
     G3, source="Clinic", target="Patient 2", weight="weight"
 )
 print(
-    f"[Member 3] Shortest Distance Route: {' -> '.join(path_km)} (Total:"
+    f"Shortest Distance Route: {' -> '.join(path_km)} (Total:"
     f" {dist_km} km)"
 )
 
